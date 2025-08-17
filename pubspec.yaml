@@ -1,0 +1,52 @@
+name: GoalFit
+description: A fitness tracking app with WebView and login functionality.
+
+publish_to: 'none'  # Prevents accidental publishing
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ✅ Core UI Packages
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+  fl_chart: ^0.70.2
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+  flutter_secure_storage: ^9.0.0
+  webview_flutter: ^4.2.2
+
+  # ✅ Firebase Core Packages
+  firebase_core: ^2.25.4
+  firebase_auth: ^4.17.4
+  cloud_firestore: ^4.15.4
+  firebase_storage: ^11.5.6     # ✅ For avatar/image upload
+
+  # ✅ Image Picker
+  image_picker: ^1.0.4          # ✅ For picking user images
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  intl: ^0.19.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/avatar_placeholder.png  # ✅ Add this line
+    - assets/images/                       # All images folder
+    - assets/gifs/                       # All images folder
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
